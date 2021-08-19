@@ -100,3 +100,14 @@ Wk 12
 
 Wk 13
 — Extra topics
+
+## Possible exercise class topics
+- 1D and 2D Ising model by transfer matrix 
+- 2D Ising model by cluster Monte Carlo 
+- 2D percolation
+- universality in Galton Watson process 
+- Percolation on a tree
+- fractional Gaussian free field in low dimensions
+- free fermion mapping of the quantum Ising model 
+- coherent state path integral (boson and fermion)
+- Sachdev-Ye-Kitaev models
