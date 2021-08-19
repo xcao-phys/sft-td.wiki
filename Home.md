@@ -1,6 +1,6 @@
-# Syllabus
+ 
 
-# Statistical Field Theory 
+# Syllabus - Statistical Field Theory 
 ICFP Masters Program Year 2, 2021-2022
 
 ## Course description
@@ -27,8 +27,10 @@ Prerequisites: Basic concepts from statistical mechanics (partition function, ph
 ## References: 
 
 John Cardy, Scaling and Renormalization in Statistical Physics, Cambridge University Press
-Denis Bernard, Statistical Field Theory and Applications, An Introduction for (and by) Amateurs
+
+Denis Bernard, Statistical Field Theory and Applications, An Introduction for (and by) Amateurs 
 [https://www.phys.ens.fr/~dbernard/Documents/Teaching/Lectures_Stat_Field_Theory_vnew.pdf](https://www.phys.ens.fr/~dbernard/Documents/Teaching/Lectures_Stat_Field_Theory_vnew.pdf)
+
 Mehran Kardar, Statistical Physics of Fields, Cambridge University Press
 
 
