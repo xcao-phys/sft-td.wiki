@@ -101,7 +101,7 @@ Wk 12
 Wk 13
 — Extra topics
 
-## Possible exercise class topics
+## Exercise class topics (preliminary)
 - 1D and 2D Ising model by transfer matrix 
 - 2D Ising model by cluster Monte Carlo 
 - 2D percolation
