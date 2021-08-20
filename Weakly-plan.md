@@ -41,8 +41,7 @@ Beginning of real space RG. Majority rule. Definition of block Hamiltonian.
 
 ### TD
 
-- Critical percolation demo
-- first numerical encounter with \nu in percolation
+- Critical percolation demo; first numerical encounter with correlation length exponent
 - Transfer matrix of 1D Ising.
 
 ## Week 3
