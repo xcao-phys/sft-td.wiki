@@ -23,7 +23,6 @@ The high temperature expansion: free energy
 
 ### TD
 
-(Ising_MC)
 - Illustration of critical 2D Ising
 - Fortuin Kasterleyn representation (alternative high T expansion at the origin of Swendsen-Wang)
 - spin-spin correlation. A first look at critical correlation function.
@@ -46,9 +45,11 @@ Beginning of real space RG. Majority rule. Definition of block Hamiltonian.
 
 - Critical percolation demo
 - first numerical encounter with \nu in percolation
-- 
+- f
 
-Week 3 Lecture: RSRG at schematic level
+## Week 3
+
+### Lecture: RSRG at schematic level
 
 RSRG. Block spins, RG transformation.
 
@@ -64,6 +65,12 @@ Multiple couplings, scaling variables.
 Relevant and irrelevant couplings.
 
 Universality. (Basin of attraction etc.)
+
+### TD
+
+Percolation on a tree by RSRG.
+
+
 
 Week 4 Lecture: Scaling nr nontrivial fp
 
