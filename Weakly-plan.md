@@ -71,7 +71,7 @@ Back to planar percolation.
 
 ## Week 4 
 
-###Lecture: Scaling nr nontrivial fp
+### Lecture: Scaling nr nontrivial fp
 
 Neimeijer-van Leeuwen treatment of Ising on triangular lattice: 
 extract flows and exponents in (J,h) plane; comment on adding more couplings.
