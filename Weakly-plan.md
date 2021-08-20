@@ -23,7 +23,7 @@ The high temperature expansion: free energy
 
 - Illustration of critical 2D Ising
 - Fortuin Kasterleyn representation (alternative high T expansion at the origin of Swendsen-Wang)
-- spin-spin correlation. A first look at critical correlation function.
+- spin-spin correlation. A first look at correlation function at criticality.
 
 ## Week 2 
 
