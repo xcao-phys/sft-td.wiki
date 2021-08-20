@@ -1,5 +1,3 @@
-# Weekly plan
-
 ## Week 1
 ### Lecture
 
@@ -45,7 +43,7 @@ Beginning of real space RG. Majority rule. Definition of block Hamiltonian.
 
 - Critical percolation demo
 - first numerical encounter with \nu in percolation
-- f
+- Transfer matrix of 1D Ising.
 
 ## Week 3
 
@@ -68,11 +66,12 @@ Universality. (Basin of attraction etc.)
 
 ### TD
 
-Percolation on a tree by RSRG.
+Percolation on a tree by RSRG: nu, one-point and two-point functions.
+Back to planar percolation.
 
+## Week 4 
 
-
-Week 4 Lecture: Scaling nr nontrivial fp
+###Lecture: Scaling nr nontrivial fp
 
 Neimeijer-van Leeuwen treatment of Ising on triangular lattice: 
 extract flows and exponents in (J,h) plane; comment on adding more couplings.
@@ -89,3 +88,7 @@ y = d - x relation.  Scaling for correlation functions at criticality / off 
 
 Example of coarse-graining logic: correlation function on cylinder.
 [Using only scale invariance, not conformal invariance]
+
+### TD
+
+- Quasi-2D Ising with transfer matrix. 
