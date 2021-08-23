@@ -22,8 +22,9 @@ The high temperature expansion: free energy
 ### TD
 
 - Illustration of critical 2D Ising
-- Fortuin Kasterleyn representation (alternative high T expansion at the origin of Swendsen-Wang)
-- spin-spin correlation. A first look at correlation function at criticality.
+- Fortuin Kasterleyn representation (equivalent to Swendsen-Wang)
+- spin-spin correlation: First look at correlation function away from and at criticality. 
+- (if time) relation to percolation connectivity
 
 ## Week 2 
 
@@ -41,8 +42,8 @@ Beginning of real space RG. Majority rule. Definition of block Hamiltonian.
 
 ### TD
 
-- Critical percolation demo; first numerical encounter with correlation length exponent
-- Transfer matrix of 1D Ising.
+- Critical percolation demo; first numerical encounter with correlation length exponent.
+- Transfer matrix of 1D Ising. (if time: start transfer matrix of 2D Ising on a strip)
 
 ## Week 3
 
@@ -65,8 +66,8 @@ Universality. (Basin of attraction etc.)
 
 ### TD
 
-Percolation on a tree by RSRG: nu, one-point and two-point functions.
-Back to planar percolation.
+Percolation on a tree by RSRG: nu, one-point and two-point functions. Hyperscaling
+Back to planar percolation. Observation of hyperscaling/one-parameter scaling 
 
 ## Week 4 
 
@@ -90,4 +91,5 @@ Example of coarse-graining logic: correlation function on cylinder.
 
 ### TD
 
-- Quasi-2D Ising with transfer matrix. 
+- Quasi-2D Ising with transfer matrix (ED). 
+- If time permits: Jordan Wigner 
