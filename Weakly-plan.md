@@ -19,7 +19,7 @@ The high temperature expansion: free energy
 
 [Passing comment: low T expansion]
 
-### TD
+### TD (Ising_MC)
 
 - Illustration of critical 2D Ising
 - Fortuin Kasterleyn representation (equivalent to Swendsen-Wang)
@@ -40,7 +40,7 @@ Beginning of real space RG. Majority rule. Definition of block Hamiltonian.
 
 ?? If time: Transfer matrix brief recap (to be ready for homework) 
 
-### TD
+### TD (percolation + Ising_ED)
 
 - Critical percolation demo; first numerical encounter with correlation length exponent.
 - Transfer matrix of 1D Ising. (if time: start transfer matrix of 2D Ising on a strip)
@@ -64,12 +64,12 @@ Relevant and irrelevant couplings.
 
 Universality. (Basin of attraction etc.)
 
-### TD
+### TD (perco_tree)
 
 Percolation on a tree by RSRG: nu, one-point and two-point functions. Hyperscaling
 Back to planar percolation. Observation of hyperscaling/one-parameter scaling 
 
-## Week 4 
+## Week 4
 
 ### Lecture: Scaling nr nontrivial fp
 
@@ -89,7 +89,7 @@ y = d - x relation.  Scaling for correlation functions at criticality / off 
 Example of coarse-graining logic: correlation function on cylinder.
 [Using only scale invariance, not conformal invariance]
 
-### TD
+### TD (Ising_ED; Ising_Fermion)
 
 - Quasi-2D Ising with transfer matrix (ED). 
 - If time permits: starts Jordan-Wigner
