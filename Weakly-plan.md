@@ -92,4 +92,4 @@ Example of coarse-graining logic: correlation function on cylinder.
 ### TD
 
 - Quasi-2D Ising with transfer matrix (ED). 
-- If time permits: Jordan Wigner 
+- If time permits: starts Jordan-Wigner
